@@ -1,0 +1,11 @@
+# Ignore the huge dataset and outputs
+notebooks/datasets/
+evaluation_results/
+outputs/
+*.json
+
+# Ignore system and cache files
+.ipynb_checkpoints/
+__pycache__/
+.cache/
+.local/
