@@ -1,3 +1,4 @@
+
 # Ignore the huge dataset and outputs
 notebooks/datasets/
 evaluation_results/
@@ -9,3 +10,44 @@ outputs/
 __pycache__/
 .cache/
 .local/
+=======
+# --- Machine Learning / Data Science ---
+# Ignore the massive COCO dataset folders
+datasets/
+data/
+coco/
+
+# Ignore large output files and evaluation results
+outputs/
+results/
+*.json
+*.csv
+
+# Ignore model weights and checkpoints
+models/
+*.pth
+*.h5
+*.ckpt
+*.weights
+
+# --- Jupyter Notebook Specific ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+Untitled.ipynb
+Untitled*.ipynb
+
+# --- Python Specific ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.venv/
+.cache/
+
+# --- OS / IDE Specific ---
+.DS_Store
+.vscode/
+.idea/
+.history/
+
